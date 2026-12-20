@@ -30,8 +30,8 @@ Anthropic Startup Program &middot; NVIDIA Inception &middot; $1.2M from TQ Ventu
 
 ## Currently building
 
-- **[Mindra](https://mindra.co)** — multi-LLM agent orchestration platform. Multi-provider routing across Anthropic, OpenAI, and Gemini with prompt-caching (98.7% cache hit rate on Anthropic), multi-agent coordination, MCP-native tool surfaces, and human-in-the-loop approvals.
-- **Mindra ecosystem partnerships** — Anthropic Startup Program (bi-weekly meetings) + NVIDIA Inception
+- **[Mindra](https://mindra.co)** — multi-LLM agent orchestration platform. Multi-provider routing across Anthropic, OpenAI, and Gemini with prompt-caching, multi-agent coordination, MCP-native tool surfaces, and human-in-the-loop approvals.
+- **Mindra ecosystem partnerships** — Anthropic Startup Program + NVIDIA Inception
 - **Public technical writing** — agent orchestration patterns, prompt caching architecture, production AI lessons
 
 
@@ -46,6 +46,6 @@ For Mindra design-partner / customer conversations: [mindra.co](https://mindra.c
 
 <div align="center">
 
-<sub>Last updated · April 2026 · Istanbul</sub>
+<sub>Last updated · December 2026 · Istanbul</sub>
 
 </div>
