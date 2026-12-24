@@ -2,50 +2,24 @@
 
 # İlker Yörü
 
-ExCTO @ [Mindra](https://mindra.co)** &middot; Building the multi-LLM agent orchestration platform
-Anthropic Startup Program &middot; NVIDIA Inception &middot; $1.2M from TQ Ventures
+## 🦁 HAKUNA MATATA 🐗
+
+No job right now. No worries either.
 
 [![Website](https://img.shields.io/badge/ilkeryoru.com-0a0a0a?style=flat-square&logo=safari&logoColor=white)](https://ilkeryoru.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ilker-yoru)
-[![Mindra](https://img.shields.io/badge/Mindra-D97757?style=flat-square)](https://mindra.co)
-[![Email](https://img.shields.io/badge/ilker@mindra.co-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ilker@mindra.co)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/ilker-yoru)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ilker.06yoru@gmail.com)
 
 </div>
 
 ---
-
-## TL;DR
 
 | | |
 |---|---|
-| **Role** | ExCTO &amp;  Ex-Co-Founder @ [Mindra](https://mindra.co) |
-| **What we build** | Multi-LLM agent orchestration platform — provider routing, prompt caching, observability, payments, MCP |
-| **Funding** | $1.2M pre-seed from [TQ Ventures](https://tqventures.com) |
-| **Programs** | Anthropic Startup Program · NVIDIA Inception |
-| **Based** | Istanbul · Mindra Inc. is a Delaware C-Corp |
-| **Education** | Koç University · Computer Science + Economics |
-| **Previously** | Bosch (Data Engineer), ControlWorks, Doping Tech |
+| **Now** | Hakuna matata |
+| **Before** | Co-founder & CTO at Mindra, a multi-LLM agent orchestration platform ($1.2M pre-seed from TQ Ventures) |
+| **Before that** | Bosch (Data Engineer), ControlWorks, Doping Tech, İşler Teknoloji (PM), İşler Cepte (VP-AI) |
+| **Education** | Koç University, Computer Science + Economics |
+| **Based in** | Istanbul |
 
----
-
-## Currently building
-
-- **[Mindra](https://mindra.co)** — multi-LLM agent orchestration platform. Multi-provider routing across Anthropic, OpenAI, and Gemini with prompt-caching, multi-agent coordination, MCP-native tool surfaces, and human-in-the-loop approvals.
-- **Mindra ecosystem partnerships** — Anthropic Startup Program + NVIDIA Inception
-- **Public technical writing** — agent orchestration patterns, prompt caching architecture, production AI lessons
-
-
-
-## Get in touch
-
-Working on something at the intersection of agents, infrastructure, or the Turkish AI ecosystem? I'm reachable at [ilker@mindra.co](mailto:ilker@mindra.co) or via [LinkedIn](https://linkedin.com/in/ilker-yoru).
-
-For Mindra design-partner / customer conversations: [mindra.co](https://mindra.co).
-
----
-
-<div align="center">
-
-<sub>Last updated · December 2026 · Istanbul</sub>
-
-</div>
+Want to talk about agents, infrastructure or the Turkish AI ecosystem? [Email me](mailto:ilker.06yoru@gmail.com) or find me on [LinkedIn](https://linkedin.com/in/ilker-yoru).
