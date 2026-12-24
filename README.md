@@ -2,7 +2,7 @@
 
 # İlker Yörü
 
-**CTO @ [Mindra](https://mindra.co)** &middot; Building the multi-LLM agent orchestration platform
+** ExCTO @ [Mindra](https://mindra.co)** &middot; Building the multi-LLM agent orchestration platform
 Anthropic Startup Program &middot; NVIDIA Inception &middot; $1.2M from TQ Ventures
 
 [![Website](https://img.shields.io/badge/ilkeryoru.com-0a0a0a?style=flat-square&logo=safari&logoColor=white)](https://ilkeryoru.com)
